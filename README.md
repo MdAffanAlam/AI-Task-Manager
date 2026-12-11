@@ -27,7 +27,6 @@ An AI-powered Task Management application that allows users to manage their dail
 - Express.js
 - JavaScript (ES Modules)
 - LangChain.js
-- LangGraph
 - Groq AI
 
 ### Database
