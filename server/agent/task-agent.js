@@ -6,7 +6,7 @@ import { createTask } from "./tools/createTask-tool.js";
 import { readTask } from "./tools/readTask-tool.js";
 import { updateTask } from "./tools/updateTask-tool.js";
 import { deleteTask } from "./tools/deleteTask-tool.js";
-import { MemorySaver } from "@langchain/langgraph";
+import { checkpointer } from "../config/chat-memory.js";
 configDotenv();
 
 //model define
@@ -14,8 +14,7 @@ const model = new ChatGroq({
   model: "openai/gpt-oss-120b",
   temperature: 0.5,
 });
-//MemorySaver define
-const checkpointer=new MemorySaver()
+
 //agent define
 export const agent = createAgent({
   model,

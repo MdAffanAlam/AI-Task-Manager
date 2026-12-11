@@ -5,11 +5,6 @@ import rehypeHighlight from "rehype-highlight";
 import "highlight.js/styles/github.css";
 
 function ChatArea() {
-  // const messages=[
-  //   { id: 1, text: "Hello! How can I help you?", sender: "user" },
-  //   { id: 2, text: "Hello! How can I help you?", sender: "user" },
-  //   { id: 3, text: "Hello! How can I help you?", sender: "user" }
-  // ]
   const [messages, setMessages] = useState([
     { id: 1, text: "Hello! How can I help you?", sender: "AI Agent" },
   ]);
