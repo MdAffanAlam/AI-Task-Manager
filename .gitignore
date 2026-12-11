@@ -32,4 +32,4 @@ Thumbs.db
 coverage/
 
 /generated/prisma
-.sqlite
+/database
