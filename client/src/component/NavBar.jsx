@@ -1,21 +1,25 @@
-import { useState } from 'react';
+import { useState } from "react";
+import { MdTaskAlt } from "react-icons/md";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
 
   const navLinks = [
-    { name: 'Home', href: '/' },
-    { name: 'About', href: '#features' },
+    { name: "Home", href: "/" },
+    { name: "About", href: "/about" },
   ];
 
   return (
     <nav className="bg-white border-b border-gray-200 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16 items-center">
-          {/* Brand / Logo */}
-          <a href="/" className="text-xl font-bold text-gray-900">
-            Task Manager
-          </a>
+      
+          <div className="flex space-x-2 ">
+          <div className="bg-gradient-to-br from-[#2A7B9B] to-[#57C785] p-2 rounded-lg">
+              <MdTaskAlt className="text-white text-md" />
+            </div>
+            <h2 className="font-bold text-gray-800 text-sm">AI Task Manager</h2>
+          </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex space-x-8 items-center">
@@ -69,12 +73,6 @@ export default function Navbar() {
               {link.name}
             </a>
           ))}
-          <a
-            href="#login"
-            className="block text-center bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700"
-          >
-            Sign In
-          </a>
         </div>
       )}
     </nav>
